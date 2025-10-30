@@ -1,0 +1,45 @@
+variable;description
+id;Unique identifier for the track.
+id_artist;Unique identifier for the artist.
+name_artist;Name of the artist.
+full_title;Full title of the song (may include artist names).
+title;Title of the song only (without extra info).
+featured_artists;Names of featured (guest) artists, if any.
+primary_artist;The main artist of the track.
+language;Main language of the lyrics.
+album;Album to which the track belongs.
+album_name;Name of the album.
+album_release_date;Date when the album was released.
+album_type;Type of album (e.g., single, album, compilation).
+id_album;Unique identifier for the album.
+album_image;URL/path of the album cover image.
+lyrics;Full lyrics of the track.
+swear_IT;Count of swear words in Italian.
+swear_EN;Count of swear words in English.
+swear_IT_words;List of Italian swear words found in the lyrics.
+swear_EN_words;List of English swear words found in the lyrics.
+n_sentences;Number of sentences in the lyrics.
+n_tokens;Number of tokens (words) in the lyrics.
+tokens_per_sent;Average number of words per sentence.
+char_per_tok;Average number of characters per token (word length).
+lexical_density;Ratio of unique words to total words (measure of vocabulary richness).
+avg_token_per_clause;Average number of tokens per clause.
+year;Release year of the track.
+month;Release month of the track.
+day;Release day of the track.
+bpm;Tempo of the song, measuring how many beats occur in one minute. Higher values = faster tempo.
+centroid;"Spectral centroid (perceived brightness of the sound). Higher centroid → brighter/tinnier timbre; lower → darker/warmer."
+rolloff;Spectral rolloff (frequency below which a percentage of spectral energy lies). Used to separate harmonic content from noise.
+flux;Spectral flux (rate of change in power spectrum between frames). High flux = rapidly changing sound.
+rms;Root Mean Square energy, i.e., overall loudness or energy of the track.
+zcr;Zero Crossing Rate (how often the signal crosses zero). High ZCR = noisier sound.
+flatness;Spectral flatness — high flatness = noise-like, low = tonal/harmonic.
+spectral_complexity;Number of peaks in the spectrum — higher = more harmonic or complex sound.
+pitch;Fundamental frequency (perceived as musical note).
+loudness;Perceived volume of the track, weighted to human hearing perception.
+disc_number;Disc number (for multi-disc albums).
+track_number;Track number within the album.
+duration_ms;Duration of the track in milliseconds.
+explicit;Whether the track is marked as explicit.
+popularity;Popularity score of the track (usually 0–100).
+stats_pageviews;Number of visualizations (page views) of the song.

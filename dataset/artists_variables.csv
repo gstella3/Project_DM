@@ -1,0 +1,15 @@
+variable;description
+id_author;Unique identifier for the artist/author.
+name;Full name of the artist.
+gender;Gender of the artist.
+birth_date;Date of birth of the artist.
+birth_place;Place of birth (usually city or town).
+nationality;Nationality of the artist.
+description;Short biography or description of the artist.
+active_start;Date when the artist started their professional activity.
+active_end;Date when the artist ended their professional activity (or missing if still active).
+province;Italian province where the artist is associated.
+region;Italian region corresponding to the artist’s province.
+country;Country associated with the artist of artist’s origin.
+latitude;Geographic latitude of the location of artist’s origin.
+longitude;Geographic longitude of the location of artist’s origin.
